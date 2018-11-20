@@ -154,4 +154,4 @@ with tf.Session() as sess:
 
 print("Accuracy: %.2f%%" % (scores[1]*100))</code></pre>
 **Output And Visualization**
-!https://imgur.com/a/BHnoBNf!
+![](https://imgur.com/a/BHnoBNf)
