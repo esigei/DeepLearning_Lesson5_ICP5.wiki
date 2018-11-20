@@ -153,5 +153,5 @@ with tf.Session() as sess:
     scores = model.evaluate(X_test, y_test, verbose=0)
 
 print("Accuracy: %.2f%%" % (scores[1]*100))</code></pre>
-
-
+**Output And Visualization**
+!https://imgur.com/a/BHnoBNf!
